@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [API Test Suite]">
+  <listeners>
+    <listener class-name="com.api.utilities.ExtentReportManager"/>
+  </listeners>
+  <test thread-count="2" parallel="tests" name="Login API Test(failed)">
+    <classes>
+      <class name="com.api.testCases.LoginTests">
+        <methods>
+          <include name="setUp"/>
+          <include name="testInvalidLogin"/>
+        </methods>
+      </class> <!-- com.api.testCases.LoginTests -->
+    </classes>
+  </test> <!-- Login API Test(failed) -->
+</suite> <!-- Failed suite [API Test Suite] -->

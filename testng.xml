@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="API Test Suite" thread-count="5" parallel="tests">
+
+	<listeners>
+		<listener class-name="com.api.utilities.ExtentReportManager" />
+	</listeners>
+
+
+	<test name="Product API Test">
+		<classes>
+			<class name="com.api.testCases.ProductTests" />
+		</classes>
+	</test>
+
+	<test name="User API Test">
+		<classes>
+			<class name="com.api.testCases.UserTests" />
+		</classes>
+
+	<test name="Cart API Test">
+		<classes>
+			<class name="com.api.testCases.CartTests" />
+		</classes>
+	</test>
+
+	
+
+	<test name="Login API Test">
+		<classes>
+			<class name="com.api.testCases.LoginTests" />
+		</classes>
+	</test>
+	
+	<test name="Schema API Validation">
+		<classes>
+			<class name="com.api.testCases.SchemaTests" />
+		</classes>
+	</test>
+	
+	
+	</test>
+</suite>
